@@ -1,0 +1,8 @@
+[2026-01-31 14:51:44,771] [INFO] [engine] Starting Stockfish at depth 18
+[2026-01-31 14:53:09,623] [INFO] [engine] Starting Stockfish at depth 18
+[2026-01-31 14:55:50,204] [INFO] [engine] Starting Stockfish at depth 18
+[2026-01-31 14:55:59,298] [INFO] [engine] Closing Stockfish engine
+[2026-01-31 14:58:26,874] [INFO] [engine] Starting Stockfish at depth 18
+[2026-01-31 14:58:31,881] [INFO] [engine] Move classified as best (drop: 8 cp)
+[2026-01-31 14:58:32,108] [INFO] [engine] Comparison features extracted
+[2026-01-31 14:59:51,886] [INFO] [engine] Closing Stockfish engine

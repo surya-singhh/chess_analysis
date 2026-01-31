@@ -1,0 +1,8 @@
+[2026-01-31 14:51:44,771] [INFO] [board] Board Initialized
+[2026-01-31 14:53:09,623] [INFO] [board] Board Initialized
+[2026-01-31 14:55:50,203] [INFO] [board] Board Initialized
+[2026-01-31 14:55:59,297] [INFO] [board] Move received: d5
+[2026-01-31 14:55:59,298] [ERROR] [board] Illegal move: d5
+[2026-01-31 14:58:26,874] [INFO] [board] Board Initialized
+[2026-01-31 14:58:31,412] [INFO] [board] Move received: d4
+[2026-01-31 14:59:51,884] [INFO] [board] User wished to exit the game
